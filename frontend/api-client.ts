@@ -4,8 +4,7 @@ type ErrorResponse = {
 };
 type SuccessResponse<ViewType> = { success: true; data: ViewType };
 export type ApiClientResponse<ViewType> =
-  | SuccessResponse<ViewType>
-  | ErrorResponse;
+  SuccessResponse<ViewType> | ErrorResponse;
 
 export type PayDayView = {
   payDate: Date;
