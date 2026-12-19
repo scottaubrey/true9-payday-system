@@ -1,4 +1,4 @@
-FROM php:8.5.14-cli-alpine AS backend-base
+FROM php:8.6.1-cli-alpine AS backend-base
 RUN mkdir /app
 WORKDIR /app
 
